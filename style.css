@@ -1,0 +1,219 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+/* First Section */
+
+.bg-img,
+.cards {
+  scroll-snap-align: start;
+  min-height: 100vh;
+}
+
+.bg-img {
+  background-image: url(./Assets/Images/airplane-front.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-blend-mode: darken;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home-text {
+  color: white;
+  text-align: center;
+}
+
+.home-text h1 {
+  font-size: 65px;
+  margin: 0;
+}
+
+.home-btn a {
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  margin: 0 10px;
+}
+
+.home-btn a:hover {
+  background-color: orange;
+  color: white;
+  transition: 0.5s;
+}
+
+.page-navigation {
+  position: absolute;
+  bottom: 30px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.page-navigation a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  border: 2px solid white;
+  padding: 10px 20px;
+  margin: 0 10px;
+}
+
+.page-navigation a:hover {
+  background-color: orange;
+  color: white;
+  transition: 0.5s;
+}
+
+/* Second Section */
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  text-align: center;
+}
+
+.card1 {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  width: 400px;
+  height: 500px;
+  border-radius: 10px;
+  background-image: url(./Assets/Images/ship.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 50%;
+  background-position: top;
+}
+
+.card2 {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  width: 400px;
+  height: 500px;
+  border-radius: 10px;
+  background-image: url(./Assets/Images/airplane-flying.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 50%;
+  background-position: top;
+}
+
+.card3 {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5);
+  width: 400px;
+  height: 500px;
+  border-radius: 10px;
+  background-image: url(./Assets/Images/truck.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 50%;
+  background-position: top;
+}
+
+.cards h2 {
+  color: rgb(44, 44, 44);
+  margin-top: 280px;
+}
+
+.cards p {
+  color: rgba(44, 44, 44, 0.8);
+  padding: 0 20px;
+}
+
+.cards a {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(69, 69, 69);
+  padding: 10px 30px;
+  border-radius: 5px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.cards a:hover {
+  background-color: rgb(44, 44, 44);
+  transition: 0.3s;
+}
+
+.cards a:active {
+  transform: scale(0.98);
+}
+
+.icon-plate {
+  position: absolute;
+  width: 70px;
+  height: 60px;
+  background-color: orange;
+  border-radius: 0px 50% 50% 0px;
+  margin-top: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.icon-plate:hover {
+  cursor: pointer;
+  background-color: seagreen;
+  transition: 0.3s;
+}
+
+.ship-icon {
+  width: 40px;
+  height: 40px;
+  background-image: url(./Assets/Icons/ship-icon.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+.ship-icon:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+.plane-icon {
+  width: 40px;
+  height: 40px;
+  background-image: url(./Assets/Icons/plane-icon.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+.plane-icon:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+.truck-icon {
+  width: 40px;
+  height: 40px;
+  background-image: url(./Assets/Icons/truck-icon.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  display: block;
+  filter: brightness(0) invert(1);
+}
+
+.truck-icon:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
